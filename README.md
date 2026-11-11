@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ConnectX – Real-Time Chat Application
 
 A beginner-friendly MERN + Socket.IO chat app with:
@@ -69,3 +70,7 @@ npm run dev
 - This is a learning/demo project. Before public production use, add rate limiting, stronger validation, secure cookie-based auth, moderation/reporting, HTTPS, logging and deployment-specific security controls.
 - Do not commit `.env` files or share your JWT secret.
 - Room names are currently a small predefined list to keep the first version simple.
+=======
+# ConnectX
+Real-time chat application built with React, Node.js, Express, MongoDB, and Socket.IO.
+>>>>>>> c13bbbeea08acd1fc0ca2e8782ba8a4dc181e2c9
